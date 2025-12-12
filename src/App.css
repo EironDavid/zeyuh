@@ -1,0 +1,10 @@
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Smooth scrolling between sections */
+section {
+  scroll-margin-top: 80px;
+}
+
